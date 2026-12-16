@@ -1,10 +1,11 @@
 1. Cloud Computing
 Cloud computing allows users to store files and run software over the internet instead of relying only on a computer's local hard drive.
-
+Example: Backing up phone photos to Google Drive or iCloud so you can open them from any device.
 
 2. Phishing
 Phishing is a type of online scam where attackers send fake emails or messages to trick people into sharing passwords or bank details.
-
+Example: Receiving a fake SMS claiming your bank account is blocked and asking you to click a suspicious link to verify your PIN.
 
 3. Firewall
 A firewall is a security system that monitors incoming and outgoing network traffic to block unauthorized access to a device or network.
+Example: Windows Defender Firewall blocking an untrusted program from connecting to the internet on a home laptop.

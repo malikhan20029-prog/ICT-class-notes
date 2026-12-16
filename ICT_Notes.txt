@@ -1,0 +1,10 @@
+1. Cloud Computing
+Cloud computing allows users to store files and run software over the internet instead of relying only on a computer's local hard drive.
+
+
+2. Phishing
+Phishing is a type of online scam where attackers send fake emails or messages to trick people into sharing passwords or bank details.
+
+
+3. Firewall
+A firewall is a security system that monitors incoming and outgoing network traffic to block unauthorized access to a device or network.
